@@ -1,0 +1,6 @@
+{
+  "name": "Absensi Face Recognition",
+  "description": "Sistem Absensi Digital dengan Face Recognition, GPS Geofencing, Laporan Excel/PDF, dan Integrasi Google Sheets & Apps Script.",
+  "requestFramePermissions": ["camera", "geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
